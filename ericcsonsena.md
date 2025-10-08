@@ -3,7 +3,7 @@
 
 Ola, me chamo Ericcson Sena de jesus, tenho 43 anos, natural do Espirito Santo, morador de uma cidade com + ou - 30.000 habitantes chamada de Conceiçao Da Barra. 
 Sou tecnico agricola com habilitaçao em agropecuaria, mas sempre gostei de tecnogia e procuro esta atualizado com as novidades tecnologicas.
-Meu grande desejo era começar a estudar essa area de programaçao e agora estou muito feliz em ter começado.
+Meu grande desejo era começar a estudar essa area de logica de programaçao e agora estou muito feliz em ter começado.
 
 Conecte-se Comigo
 
@@ -18,7 +18,7 @@ Conecte-se Comigo
 
 Habilidades
 
-minhas habilidades sao praticamente na gestao de gente, na demanda de serviços, controle de qualidade .
+minhas habilidades sao praticamente na gestao de pessoas, na demanda de serviços, controle de qualidade .
 
 STATS
 
@@ -26,7 +26,7 @@ STATS
 
 Novas habilidades
 
-Linguagens de Promaçao
+Linguagens de Programaçao
 
 ![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=ERICCSONSENA&bg_color=000&border_color=30A3DC&title_color=E94D5F&text_color=FFF)
 
@@ -52,6 +52,7 @@ Ferramentas
 Repositorio
 
 [![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=ERICCSONSENA&repo=dio-lab-open-source/ericcsonsena&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/ERICCSONSENA/dio-lab-open-source/ericcsonsena)
+
 
 
 
